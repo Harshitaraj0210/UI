@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Footer UI</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Font Awesome for Icons -->
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+
+<body class="bg-gray-900 text-gray-300">
+
+    <footer class="border-t border-gray-700 mt-10">
+        <div class="mx-auto max-w-7xl px-6 py-12">
+
+            <!-- Top Grid Area -->
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+
+                <!-- Column 1 -->
+                <div>
+                    <h3 class="text-white font-semibold mb-4">Section</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="hover:text-white">Home</a></li>
+                        <li><a href="#" class="hover:text-white">Features</a></li>
+                        <li><a href="#" class="hover:text-white">Pricing</a></li>
+                        <li><a href="#" class="hover:text-white">FAQs</a></li>
+                        <li><a href="#" class="hover:text-white">About</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 2 -->
+                <div>
+                    <h3 class="text-white font-semibold mb-4">Section</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="hover:text-white">Home</a></li>
+                        <li><a href="#" class="hover:text-white">Features</a></li>
+                        <li><a href="#" class="hover:text-white">Pricing</a></li>
+                        <li><a href="#" class="hover:text-white">FAQs</a></li>
+                        <li><a href="#" class="hover:text-white">About</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 3 -->
+                <div>
+                    <h3 class="text-white font-semibold mb-4">Section</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="hover:text-white">Home</a></li>
+                        <li><a href="#" class="hover:text-white">Features</a></li>
+                        <li><a href="#" class="hover:text-white">Pricing</a></li>
+                        <li><a href="#" class="hover:text-white">FAQs</a></li>
+                        <li><a href="#" class="hover:text-white">About</a></li>
+                    </ul>
+                </div>
+
+                <!-- Subscribe Area -->
+                <div>
+                    <h3 class="text-white font-semibold mb-4">Subscribe to our newsletter</h3>
+                    <p class="text-gray-400 mb-4">
+                        Monthly digest of what's new and exciting from us.
+                    </p>
+
+                    <div class="flex">
+                        <input
+                            type="email"
+                            placeholder="Email address"
+                            class="flex-1 px-4 py-2 rounded-l-md bg-gray-800 border border-gray-700 text-gray-200 focus:outline-none"
+                        >
+                        <button class="bg-blue-600 px-4 py-2 rounded-r-md text-white hover:bg-blue-700">
+                            Subscribe
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Bottom Section -->
+            <div class="flex justify-between items-center mt-10 border-t border-gray-700 pt-6">
+
+                <p class="text-gray-400">© 2025 Company, Inc. All rights reserved.</p>
+
+                <!-- Icons -->
+                <div class="flex space-x-6">
+
+                    <!-- Instagram -->
+                    <a href="#" class="text-gray-400 hover:text-white text-2xl">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+
+                    <!-- Facebook -->
+                    <a href="#" class="text-gray-400 hover:text-white text-2xl">
+                        <i class="fab fa-facebook"></i>
+                    </a>
+
+                </div>
+            </div>
+
+        </div>
+    </footer>
+
+</body>
+</html>
